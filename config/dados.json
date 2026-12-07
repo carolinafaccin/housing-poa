@@ -1,0 +1,17 @@
+{
+  "conjuntos": {
+    "base": {
+      "padrao": true,
+      "ler": [
+        "sources/faccin_zenodo/housing-poa",
+        "sources/ibge/hidrografia/2017/t0",
+        "sources/prefeituras_municipais/porto_alegre/mcmv_2/t0",
+        "outputs/housing-poa"
+      ],
+      "escrever": [
+        "outputs/housing-poa",
+        "sources/faccin_zenodo/housing-poa"
+      ]
+    }
+  }
+}
